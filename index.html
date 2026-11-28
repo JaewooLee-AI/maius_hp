@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>주식회사 메이어스자산운용 | MAIUS Asset Management</title>
+  <meta name="description" content="금융위원회 등록 일반사모집합투자업·투자일임업 및 기획재정부 외국환업무 취급기관 주식회사 메이어스자산운용. 리서치 기반 IPO·코스닥벤처·메자닌 및 글로벌 구조화 대체투자 솔루션을 제공합니다.">
+  <meta property="og:title" content="주식회사 메이어스자산운용 | MAIUS Asset Management">
+  <meta property="og:description" content="흔들리지 않는 신뢰와 차별화된 수익을 설계하는 여의도 전문 사모자산운용사">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/images/maius-logo.png" type="image/png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       1. Sticky Institutional Header
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="주식회사 메이어스자산운용 홈">
+        <img
+          src="assets/images/maius-logo.png"
+          alt="주식회사 메이어스자산운용"
+          width="159"
+          height="65"
+          class="brand-logo-img"
+          decoding="async"
+        >
+      </a>
+
+      <nav class="desktop-nav" aria-label="주요 메뉴">
+        <a href="#strategies" class="nav-link">운용전략</a>
+        <a href="#philosophy" class="nav-link">투자철학</a>
+        <a href="#governance" class="nav-link">조직·거버넌스</a>
+        <a href="#about" class="nav-link">회사소개·연혁</a>
+        <a href="#disclosures" class="nav-link">공시센터</a>
+        <a href="#contact" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-fraud-pill" data-open-fraud>
+          <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="M12 8v4" />
+            <path d="M12 16h.01" />
+          </svg>
+          <span>사칭 주의 안내</span>
+        </button>
+        <button type="button" id="btnOpenMobileNav" class="btn-mobile-menu" aria-label="모바일 메뉴 열기">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ====================================================================
+         2. Cinematic Ambient-Motion Hero & Trust KPI Bar
+         ==================================================================== -->
+    <section class="hero-section" aria-label="메이어스자산운용 핵심 비전">
+      <div class="hero-reel" id="heroReel">
+        <div class="hero-slide is-active">
+          <img
+            src="assets/images/hero_yeouido_twilight.jpg"
+            alt="황혼빛이 내려앉은 서울 여의도 금융지구와 한강의 야경"
+            width="1376"
+            height="768"
+            fetchpriority="high"
+          >
+        </div>
+        <div class="hero-slide">
+          <img
+            src="assets/images/hero_boardroom_motion.jpg"
+            alt="여의도 스카이라인이 내려다보이는 메이어스자산운용 투자심의 회의실"
+            width="1376"
+            height="768"
+            fetchpriority="low"
+            loading="lazy"
+          >
+        </div>
+      </div>
+
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-top-row">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span>FSC REGISTERED ASSET MANAGER · 일반사모 · 투자일임 · 외국환업무</span>
+          </div>
+
+          <div class="reel-controls" aria-label="배경 모션 제어">
+            <button type="button" class="reel-dot is-active" aria-label="여의도 야경 장면 보기" aria-pressed="true"></button>
+            <button type="button" class="reel-dot" aria-label="투자심의실 장면 보기" aria-pressed="false"></button>
+            <button type="button" id="btnReelToggle" class="reel-toggle-btn" aria-pressed="false">⏸ 모션 정지</button>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="hero-eyebrow">MAIUS ASSET MANAGEMENT · YEOUIDO, SEOUL</p>
+          <h1 class="hero-title">
+            흔들리지 않는 신뢰와<br>
+            <span class="hero-title-accent">차별화된 수익</span>을 설계합니다
+          </h1>
+          <p class="hero-desc">
+            주식회사 메이어스자산운용은 은행·증권·부동산 개발 분야의 전문 인력이 모여 2022년 5월 설립한
+            금융위원회 등록 자산운용사입니다. 리서치 기반의 운용 전략과 철저한 리스크 관리를 통해
+            IPO·코스닥벤처·메자닌과 글로벌 구조화 대체투자 시장에서 최적의 솔루션을 제공합니다.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#strategies" class="btn-primary-brand">운용전략 살펴보기 ↓</a>
+            <a href="#disclosures" class="btn-outline-glass">경영공시 바로가기</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="container kpi-grid">
+          <div class="kpi-item">
+            <div class="kpi-label">설립년월</div>
+            <div class="kpi-value tabular-nums">2022.05.06</div>
+            <div class="kpi-sub">여의도 금융중심지 본점</div>
+          </div>
+          <div class="kpi-item">
+            <div class="kpi-label">납입 자본금</div>
+            <div class="kpi-value tabular-nums">15억 원</div>
+            <div class="kpi-sub">1,500,000,000원</div>
+          </div>
+          <div class="kpi-item">
+            <div class="kpi-label">금융위 등록</div>
+            <div class="kpi-value">일반사모 · 투자일임</div>
+            <div class="kpi-sub">제2022-209호 · 제2023-107호</div>
+          </div>
+          <div class="kpi-item">
+            <div class="kpi-label">글로벌 외환 인가</div>
+            <div class="kpi-value">외국환업무 취급기관</div>
+            <div class="kpi-sub">기획재정부 제2023-21호</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. Investment Strategies (운용전략 및 핵심 사업 부문)
+         ==================================================================== -->
+    <section class="section" id="strategies">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Core Competence &amp; Strategies</span>
+          <h2 class="section-title">운용전략 및 전문 사업 부문</h2>
+          <p class="section-subtitle">
+            전통 자본시장의 기민한 알파 전략과 실물·구조화 대체투자의 안정적 현금흐름을 결합하여 균형 잡힌 수익 구조를 추구합니다.
+          </p>
+        </div>
+
+        <div class="strategy-grid" id="strategyGrid"></div>
+
+        <article class="management-support-card reveal-on-scroll" data-division-card="corporate-management">
+          <div>
+            <span class="section-eyebrow management-support-eyebrow">Management &amp; Risk Support</span>
+            <h3 class="management-support-title">
+              경영관리본부 · 준법·리스크 통제 인프라
+            </h3>
+            <p class="management-support-desc">
+              회계·총무 지원 및 고유재산의 건전한 운용과 함께, 독립된 준법감시인·투자심의위원회·리스크관리위원회가 운용의 투명성과 투자자 보호를 뒷받침합니다.
+            </p>
+          </div>
+          <div class="support-pills">
+            <span class="support-pill">고유재산 안정 운용</span>
+            <span class="support-pill">회계 · 총무 통합 관리</span>
+            <span class="support-pill">준법 · 리스크 사전 심의</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. Investment Philosophy & Maia Brand Heritage
+         ==================================================================== -->
+    <section class="section section-white" id="philosophy">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Investment Philosophy</span>
+          <h2 class="section-title">원칙에 충실한 투자철학 &amp; 브랜드 기원</h2>
+          <p class="section-subtitle">
+            금융위원회 등록 자산운용사로서 변동성이 큰 시장에서도 일관된 원칙으로 투자자의 자산 증식에 기여합니다.
+          </p>
+        </div>
+
+        <div class="philosophy-layout">
+          <div class="philosophy-visuals">
+            <figure class="editorial-photo-card reveal-on-scroll">
+              <img
+                src="assets/images/philosophy_research.jpg"
+                alt="여의도 야경이 보이는 차분한 리서치 서재와 브라스 스탠드"
+                width="1200"
+                height="896"
+                loading="lazy"
+              >
+              <figcaption class="editorial-photo-caption">
+                <span>Research &amp; Discipline</span>
+                <strong>철저한 현장 실사와 데이터 기반 리스크 관리</strong>
+              </figcaption>
+            </figure>
+
+            <figure class="editorial-photo-card reveal-on-scroll">
+              <img
+                src="assets/images/philosophy_growth_maia.jpg"
+                alt="봄 햇살이 비치는 대리석과 유리의 현대적인 아트리움 공간"
+                width="1200"
+                height="896"
+                loading="lazy"
+              >
+              <figcaption class="editorial-photo-caption">
+                <span>Origin of MAIUS</span>
+                <strong>성장과 풍요를 상징하는 이름, Maia</strong>
+              </figcaption>
+            </figure>
+
+            <div class="maia-origin-box">
+              <h3>The Etymology of MAIUS</h3>
+              <p>
+                <strong>Maius</strong>는 라틴어로 <strong>5월</strong>을 뜻하며, 로마 신화 속 봄과 성장의 여신인 <strong>마이아(Maia)</strong>에서 유래하였습니다.
+                계절이 움트는 5월처럼 고객의 자산이 견실하게 성장할 수 있는 토대를 만듭니다.
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div class="pillars-stack" id="pillarsStack"></div>
+
+            <div class="greeting-quote-box reveal-on-scroll">
+              <p>
+                “변동성이 큰 자본시장에서 차별화된 자산운용 능력과 전문성을 바탕으로 투자자(Investor)의 자산 증식에 기여하고,
+                고객(Client)에게 최적의 솔루션을 제공하는 자산운용사가 되겠습니다.”
+              </p>
+              <div class="greeting-signoff">
+                <span>(주)메이어스자산운용 임직원 일동</span>
+                <span>대표이사 이춘원</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. Governance & Accessible HTML Organization Chart + Facts & History
+         ==================================================================== -->
+    <section class="section" id="governance">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Governance &amp; Organization</span>
+          <h2 class="section-title">조직도 및 내부통제 거버넌스</h2>
+          <p class="section-subtitle">
+            기존 이미지로만 제공되던 조직도를 웹 접근성과 모바일 가독성을 갖춘 구조화된 거버넌스 체계로 개편했습니다. 각 본부를 선택하면 해당 운용전략으로 이동합니다.
+          </p>
+        </div>
+
+        <div class="org-tree-shell reveal-on-scroll" aria-label="메이어스자산운용 조직 및 거버넌스 구조">
+          <div class="org-tier">
+            <div class="org-node-primary">이사회 (Board of Directors)</div>
+            <div class="org-advisory-row" aria-label="자문 및 감사">
+              <span class="org-chip">고문</span>
+              <span class="org-chip">감사</span>
+            </div>
+          </div>
+
+          <div class="org-connector" aria-hidden="true"></div>
+
+          <div class="org-tier">
+            <div class="org-node-ceo">대표이사 (CEO 이춘원)</div>
+          </div>
+
+          <div class="org-connector" aria-hidden="true"></div>
+
+          <div class="org-tier">
+            <div class="org-committees-grid" aria-label="독립 통제 및 심의 기구">
+              <div class="org-committee-box">
+                <strong>준법감시인</strong>
+                <span>법규 준수 · 내부통제</span>
+              </div>
+              <div class="org-committee-box">
+                <strong>투자심의위원회</strong>
+                <span>투자 적정성 · 밸류에이션 심의</span>
+              </div>
+              <div class="org-committee-box">
+                <strong>리스크관리위원회</strong>
+                <span>위험 한도 · 사후 모니터링</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="org-connector" aria-hidden="true"></div>
+
+          <div class="org-divisions-grid">
+            <button type="button" class="org-division-card" data-jump-division="asset-management">
+              <h4>자산운용본부</h4>
+              <p class="org-division-sub">주식 | 채권 운용</p>
+              <ul>
+                <li>• IPO | 코스닥벤처펀드</li>
+                <li>• 상장 | 비상장 메자닌</li>
+                <li>• 장외주식 (Pre-IPO)</li>
+                <li>• 투자일임</li>
+              </ul>
+            </button>
+
+            <button type="button" class="org-division-card" data-jump-division="structured-products">
+              <h4>구조화상품본부</h4>
+              <p class="org-division-sub">대체투자 | 부동산</p>
+              <ul>
+                <li>• 해외 대체투자 재간접 펀드 (세컨더리 | 메자닌 | 산림 등)</li>
+                <li>• 자산유동화 | 항공기 및 선박금융</li>
+                <li>• 국내 및 해외 부동산</li>
+              </ul>
+            </button>
+
+            <button type="button" class="org-division-card" data-jump-division="corporate-management">
+              <h4>경영관리본부</h4>
+              <p class="org-division-sub">경영 지원 · 고유재산</p>
+              <ul>
+                <li>• 회사 일반 관리 (회계 및 총무)</li>
+                <li>• 고유재산 운용</li>
+              </ul>
+            </button>
+          </div>
+        </div>
+
+        <div class="facts-history-grid" id="about">
+          <div class="panel-card reveal-on-scroll">
+            <div class="panel-card-header">
+              <h3>회사개요 (Corporate Overview)</h3>
+              <span class="panel-badge">금융위 등록 운용사</span>
+            </div>
+            <dl class="facts-dl" id="companyFactsDl"></dl>
+          </div>
+
+          <div class="panel-card reveal-on-scroll">
+            <div class="panel-card-header">
+              <h3>주요 연혁 (Milestones)</h3>
+              <span class="panel-badge">2022 – 2023+</span>
+            </div>
+            <ul class="timeline-list" id="historyTimeline"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. Disclosure Center (공시센터)
+         ==================================================================== -->
+    <section class="section section-white" id="disclosures">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Regulatory Disclosures</span>
+          <h2 class="section-title">공시센터 (경영공시 · 펀드공시)</h2>
+          <p class="section-subtitle">
+            자본시장법 및 금융투자업 규정에 따른 분기 영업보고서, 감사보고서, 주주총회 및 임원 공시 내역을 투명하게 제공합니다.
+          </p>
+        </div>
+
+        <div class="disclosure-toolbar">
+          <div class="tab-group" role="tablist" aria-label="공시 구분">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-disclosure-tab="management">
+              경영공시
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-disclosure-tab="fund">
+              펀드공시
+            </button>
+          </div>
+
+          <div class="disclosure-filters">
+            <label for="disclosureYearSelect" class="sr-only">연도 필터</label>
+            <select id="disclosureYearSelect" class="filter-select">
+              <option value="all">전체 연도</option>
+              <option value="2026">2026년</option>
+              <option value="2022">2022년</option>
+            </select>
+            <label for="disclosureSearchInput" class="sr-only">공시 제목 검색</label>
+            <input type="search" id="disclosureSearchInput" class="filter-input" placeholder="공시 제목 검색 (예: 영업보고서, 감사)">
+          </div>
+        </div>
+
+        <div id="managementPanel" role="tabpanel">
+          <div class="category-pills" aria-label="공시 유형 필터">
+            <button type="button" class="cat-pill is-active" data-disclosure-cat="전체">전체</button>
+            <button type="button" class="cat-pill" data-disclosure-cat="영업보고서">영업보고서</button>
+            <button type="button" class="cat-pill" data-disclosure-cat="주주총회/임원">주주총회·임원</button>
+            <button type="button" class="cat-pill" data-disclosure-cat="감사/경영사항">감사·경영사항</button>
+          </div>
+
+          <p id="disclosureCountText" class="disclosure-count"></p>
+
+          <div class="table-scroll-wrap">
+            <table class="disclosure-table" aria-label="경영공시 목록">
+              <thead>
+                <tr>
+                  <th style="width: 130px;">구분</th>
+                  <th>공시 제목</th>
+                  <th style="width: 120px;">등록일</th>
+                  <th style="width: 120px;">확인</th>
+                </tr>
+              </thead>
+              <tbody id="disclosureTbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="fundPanel" role="tabpanel" hidden>
+          <div class="fund-empty-box">
+            <h3>현재 일반 공개 펀드공시 게시글이 없습니다</h3>
+            <p>
+              당사가 운용하는 일반사모집합투자기구의 자산운용보고서 및 펀드별 주요 공시는 자본시장법 기준에 따라
+              해당 적격·기관투자자 및 수탁사·판매사를 통해 개별 교부되며, 공개 펀드공시 등록 시 이 영역에 게시됩니다.
+            </p>
+            <div class="fund-empty-actions">
+              <a href="https://maiusam.co.kr/notice/fund/" target="_blank" rel="noopener noreferrer" class="btn-map-ext">
+                기존 펀드공시 게시판 확인 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. Contact Us & Yeouido Map + Fraud Notice Strip
+         ==================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Headquarters &amp; Contact</span>
+          <h2 class="section-title">여의도 본사 오시는 길 · 기관 문의</h2>
+          <p class="section-subtitle">
+            서울특별시 영등포구 국제금융로8길 11, 대영빌딩 1005호 (10층) · 대표전화 02-2070-6260
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="panel-card">
+            <div class="panel-card-header">
+              <h3>오시는 길 (여의도 대영빌딩)</h3>
+              <span class="panel-badge">여의도 금융중심지</span>
+            </div>
+
+            <div class="map-frame-wrap" aria-label="여의도 대영빌딩 본사 위치 안내">
+              <svg class="map-grid-bg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="yeouido-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+                    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#93b4f5" stroke-width="0.7" />
+                  </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#yeouido-grid)" />
+              </svg>
+              <div class="map-pin-card">
+                <strong class="map-pin-title">
+                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>주식회사 메이어스자산운용 본사</span>
+                </strong>
+                <span>서울특별시 영등포구 국제금융로8길 11, 대영빌딩 1005호 (10층)</span>
+                <span class="map-pin-highlight">여의도 금융중심지 · 한국거래소(KRX) 및 금융감독원 인접</span>
+              </div>
+              <div class="map-transit-pills">
+                <span class="map-transit-pill">5·9호선 여의도역 5번 출구 도보권</span>
+                <span class="map-transit-pill">9호선·신림선 샛강역 1번 출구 도보권</span>
+                <span class="map-transit-pill">대영빌딩 주차 가능</span>
+              </div>
+            </div>
+
+            <div class="map-quick-links">
+              <a href="https://maps.google.com/?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C+%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC+%EA%B5%AD%EC%A0%9C%EA%B8%88%EC%9C%B5%EB%A1%9C8%EA%B8%B8+11" target="_blank" rel="noopener noreferrer" class="btn-map-ext">Google 지도 ↗</a>
+              <a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%20%EA%B5%AD%EC%A0%9C%EA%B8%88%EC%9C%B5%EB%A1%9C8%EA%B8%B8%2011" target="_blank" rel="noopener noreferrer" class="btn-map-ext">네이버 지도 ↗</a>
+              <a href="https://map.kakao.com/link/search/%EB%8C%80%EC%98%81%EB%B9%8C%EB%94%A9%20%EA%B5%AD%EC%A0%9C%EA%B8%88%EC%9C%B5%EB%A1%9C8%EA%B8%B8%2011" target="_blank" rel="noopener noreferrer" class="btn-map-ext">카카오맵 ↗</a>
+              <a href="tel:02-2070-6260" class="btn-map-ext">전화 걸기 (02-2070-6260)</a>
+            </div>
+
+            <dl class="facts-dl contact-facts-dl">
+              <div class="facts-row">
+                <dt>주소</dt>
+                <dd>서울특별시 영등포구 국제금융로8길 11, 대영빌딩 1005호 (10층)</dd>
+              </div>
+              <div class="facts-row">
+                <dt>Tel / Fax</dt>
+                <dd class="tabular-nums">02-2070-6260 / Fax. 02-6949-6260</dd>
+              </div>
+              <div class="facts-row">
+                <dt>E-mail</dt>
+                <dd><a href="mailto:maius@maiusam.co.kr">maius@maiusam.co.kr</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="panel-card">
+            <div class="panel-card-header">
+              <h3>기관투자자 · 협업 문의</h3>
+              <span class="panel-badge">시연용 프로토타입</span>
+            </div>
+
+            <form id="institutionalInquiryForm" class="inquiry-form">
+              <div class="form-row-2">
+                <div>
+                  <label for="inqName" class="field-label">성명 / 직함</label>
+                  <input type="text" id="inqName" class="form-control" placeholder="홍길동 팀장" required>
+                </div>
+                <div>
+                  <label for="inqOrg" class="field-label">소속 기관 / 법인명</label>
+                  <input type="text" id="inqOrg" class="form-control" placeholder="기관명" required>
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div>
+                  <label for="inqPhone" class="field-label">연락처</label>
+                  <input type="tel" id="inqPhone" class="form-control" placeholder="02-0000-0000" required>
+                </div>
+                <div>
+                  <label for="inqType" class="field-label">문의 구분</label>
+                  <select id="inqType" class="form-control">
+                    <option>IPO · 코스닥벤처 · 메자닌 펀드</option>
+                    <option>맞춤형 투자일임 상담</option>
+                    <option>구조화금융 · 해외 대체투자 협업</option>
+                    <option>기타 일반 문의</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label for="inqBody" class="field-label">문의 내용</label>
+                <textarea id="inqBody" class="form-control" rows="4" placeholder="검토 중인 운용 전략이나 미팅 희망 일정을 남겨주세요." required></textarea>
+              </div>
+              <button type="submit" class="btn-submit-navy">문의 접수 미리보기</button>
+              <div id="inquiryStatusNote" class="form-status-note" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+
+        <div class="fraud-strip" aria-label="당사 사칭 금융사기 주의 안내">
+          <div>
+            <h3>
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                <line x1="12" y1="9" x2="12" y2="13" />
+                <line x1="12" y1="17" x2="12.01" y2="17" />
+              </svg>
+              <span>당사 사칭 금융사기(불법 리딩방·피싱) 주의 안내</span>
+            </h3>
+            <p>
+              메이어스자산운용은 일반 개인에게 투자 권유를 하지 않으며, 카카오톡·SNS 등 비공식 채널을 통한 상담·링크전송·입금 요청 및 개인·제3자 명의 계좌 수취를 절대 하지 않습니다.
+            </p>
+          </div>
+          <div class="fraud-strip-actions">
+            <button type="button" class="btn-primary-brand" data-open-fraud>공식 안내문 전문</button>
+            <a href="https://fine.fss.or.kr/" target="_blank" rel="noopener noreferrer" class="btn-outline-glass">금감원 신고 (1332) ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       8. Institutional Regulatory Footer (Architectural White Surface)
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="footer-brand-link" aria-label="주식회사 메이어스자산운용 홈">
+            <img
+              src="assets/images/maius-logo.png"
+              alt="주식회사 메이어스자산운용"
+              width="159"
+              height="65"
+              class="footer-logo-img"
+              loading="lazy"
+            >
+          </a>
+          <p class="footer-company-name">주식회사 메이어스자산운용</p>
+          <p class="footer-meta-copy">
+            대표이사: 이춘원 · 설립일: 2022년 5월 6일 · 자본금: 15억 원<br>
+            일반사모집합투자업 (금융위 제2022-209호) · 투자일임업 (금융위 제2023-107호)<br>
+            외국환업무 취급기관 (기획재정부 제2023-21호)<br>
+            서울특별시 영등포구 국제금융로8길 11, 대영빌딩 1005호 (10층)<br>
+            Tel: 02-2070-6260 · Fax: 02-6949-6260 · E-mail: maius@maiusam.co.kr
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Site Map</div>
+          <ul class="footer-links">
+            <li><a href="#strategies">운용전략 (자산운용 · 구조화상품)</a></li>
+            <li><a href="#philosophy">투자철학 &amp; 브랜드 기원</a></li>
+            <li><a href="#governance">조직도 및 거버넌스</a></li>
+            <li><a href="#about">회사개요 및 연혁</a></li>
+            <li><a href="#disclosures">경영공시 · 펀드공시</a></li>
+            <li><a href="#contact">여의도 본사 Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Regulatory Agencies (HTTPS)</div>
+          <ul class="footer-links">
+            <li><a href="https://www.fss.or.kr/fss/main/contents.do?menuNo=200000" target="_blank" rel="noopener noreferrer">금융감독원 (FSS) ↗</a></li>
+            <li><a href="https://www.fsc.go.kr/" target="_blank" rel="noopener noreferrer">금융위원회 (FSC) ↗</a></li>
+            <li><a href="https://www.kofia.or.kr/" target="_blank" rel="noopener noreferrer">금융투자협회 (KOFIA) ↗</a></li>
+            <li><a href="https://dart.fss.or.kr/" target="_blank" rel="noopener noreferrer">DART 전자공시 ↗</a></li>
+            <li><a href="https://fine.fss.or.kr/" target="_blank" rel="noopener noreferrer">금융소비자정보포털 파인 (FINE) ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 MAIUS Asset Management Co., Ltd. All Rights Reserved.</span>
+        <button type="button" class="btn-fraud-pill" data-open-fraud>
+          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="M12 8v4" />
+            <path d="M12 16h.01" />
+          </svg>
+          <span>사칭 금융사기 주의 안내 다시보기</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       9. Native <dialog> Modals (Light-Dismiss + Scroll Containment)
+       ====================================================================== -->
+  <dialog id="fraudDialog" closedby="any" aria-labelledby="fraudDialogTitle">
+    <div class="dialog-header">
+      <h2 id="fraudDialogTitle">당사 사칭 금융사기 주의 안내</h2>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn" aria-label="안내창 닫기">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p>
+        최근 당사 명칭·로고·임직원 정보를 도용하여 투자 권유, 해외펀드 가입, 비공개 상품 제공 등을 빙자한 사칭 금융사기 사례가 발생하고 있습니다.
+      </p>
+      <div class="fraud-alert-highlight">
+        당사는 일반 개인에게 투자 권유를 하지 않으며 카카오톡·SNS 등 비공식 채널을 통한 상담·링크전송·입금 요청을 절대 하지 않습니다. 또한 개인·제3자 명의 계좌로 투자금을 받지 않습니다.
+      </div>
+      <p>
+        위 행위는 모두 당사와 무관하오니 각별히 주의하시기 바라며, 의심스러운 연락을 받으신 경우 아래 공식 기관으로 즉시 신고해 주시기 바랍니다.
+      </p>
+      <p class="fraud-report-line">
+        불법 금융 신고: 금융감독원 (www.fss.or.kr / 국번 없이 1332) · 경찰청 112
+      </p>
+    </div>
+    <form method="dialog" class="dialog-footer">
+      <label class="checkbox-control" for="fraudSnoozeCheckbox">
+        <input type="checkbox" id="fraudSnoozeCheckbox" class="brand-checkbox">
+        <span>오늘 하루 보지 않기</span>
+      </label>
+      <button type="submit" class="btn-submit-navy">확인 및 닫기</button>
+    </form>
+  </dialog>
+
+  <dialog id="disclosureDialog" closedby="any" aria-labelledby="disclosureDialogTitle">
+    <div class="dialog-header">
+      <h2 id="disclosureDialogTitle">공시 상세</h2>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn" aria-label="공시 상세창 닫기">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p id="disclosureDialogMeta" class="dialog-meta"></p>
+      <p id="disclosureDialogBody"></p>
+      <p id="disclosureDialogFile" class="dialog-file-box"></p>
+    </div>
+    <div class="dialog-footer">
+      <a id="disclosureDialogLink" href="https://maiusam.co.kr/notice/management/" target="_blank" rel="noopener noreferrer" class="btn-primary-brand btn-sm">
+        공식 공시 페이지 ↗
+      </a>
+      <form method="dialog">
+        <button type="submit" class="btn-map-ext">닫기</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog id="mobileNavDialog" class="nav-drawer-dialog" closedby="any" aria-labelledby="mobileNavTitle">
+    <div class="dialog-header">
+      <img
+        src="assets/images/maius-logo.png"
+        alt="주식회사 메이어스자산운용"
+        width="159"
+        height="65"
+        class="drawer-logo-img"
+      >
+      <h2 id="mobileNavTitle" class="sr-only">MAIUS 메뉴</h2>
+      <form method="dialog">
+        <button type="submit" class="dialog-close-btn" aria-label="메뉴 닫기">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </form>
+    </div>
+    <nav aria-label="모바일 전체 메뉴">
+      <ul class="mobile-nav-list">
+        <li><a href="#strategies" class="mobile-nav-link">운용전략</a></li>
+        <li><a href="#philosophy" class="mobile-nav-link">투자철학 &amp; 브랜드 기원</a></li>
+        <li><a href="#governance" class="mobile-nav-link">조직·거버넌스</a></li>
+        <li><a href="#about" class="mobile-nav-link">회사개요·연혁</a></li>
+        <li><a href="#disclosures" class="mobile-nav-link">공시센터</a></li>
+        <li><a href="#contact" class="mobile-nav-link">여의도 본사 Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn-fraud-pill btn-fraud-pill-full" data-open-fraud>
+        <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          <path d="M12 8v4" />
+          <path d="M12 16h.01" />
+        </svg>
+        <span>당사 사칭 금융사기 주의 안내</span>
+      </button>
+    </div>
+  </dialog>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
